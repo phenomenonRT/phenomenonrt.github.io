@@ -7,4 +7,7 @@ $h="MY-NAME-SERVER"; $ip="MY-SERVER-IP"; $u="root"; $d="$env:USERPROFILE\.ssh"; 
 ```
 
 ### Как удалить ключ ssh
+```
 ssh MY-NAME-SERVER "rm -f ~/.ssh/authorized_keys"
+
+```
